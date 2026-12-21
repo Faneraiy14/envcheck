@@ -70,7 +70,7 @@ in the values by hand: the tool doesn't guess passwords or tokens.
 }
 ```
 
-Sample output:
+Sample output (the tool itself prints these messages in Ukrainian):
 
 ```
 ✗ Missing keys (present in .env.example, absent from .env):
